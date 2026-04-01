@@ -1,0 +1,96 @@
+.flex{
+    border: 5px solid red;
+    height: 350px;
+    width: 462px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.veg{
+    border: 2px solid gray;
+    height: 150px;
+    width: 150px;
+    background-image:url(vegetables.jpg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.frt{
+     border: 2px solid gray;
+    height: 150px;
+    width: 150px;
+    background-image:url(fruits.jpg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.gbag{
+     border: 2px solid gray;
+    height: 150px;
+    width: 150px;
+    background-image:url(grocery.jpg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.sbag{
+     border: 2px solid gray;
+    height: 150px;
+    width: 150px;
+    background-image:url(shopping\ bagg.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.tbag{
+     border: 2px solid gray;
+    height: 150px;
+    width: 150px;
+    background-image:url(tote\ bag.jpg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.bbag{
+     border: 2px solid gray;
+    height: 150px;
+    width: 150px;
+    background-image:url(backpack.jpg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.name1{
+    border: 1px solid gray;
+    text-align: center;
+    margin-top: 153px;
+    background-color:rgb(159, 224, 159);
+}
+.name2{
+    border: 1px solid gray;
+    text-align: center;
+    margin-top: 153px;
+     background-color: rgb(238, 165, 138);
+}
+.name3{
+    border: 1px solid gray;
+    text-align: center;
+    margin-top: 153px;
+    background-color: rgb(166, 221, 166);
+     background-color: rgb(238, 165, 138);
+
+}
+.name4{
+    border: 1px solid gray;
+    text-align: center;
+    margin-top: 153px;
+    background-color: rgb(238, 165, 138);
+
+}
+.name5{
+    border: 1px solid gray;
+    text-align: center;
+    margin-top: 153px;
+    background-color: rgb(238, 165, 138);
+
+}
+.name6{
+    border: 1px solid gray;
+    text-align: center;
+    margin-top: 153px;
+    background-color:rgb(159, 224, 159);
+
+}
